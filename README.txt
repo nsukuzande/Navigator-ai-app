@@ -1,26 +1,27 @@
-NAVIGATOR AI — PWA PROTOTYPE v0.1
+NAVIGATOR AI — FUNCTIONAL PWA PROTOTYPE v0.3
 
 WHAT IS INCLUDED
-- Dashboard with statistics from your 1,406 original rounds
+- Dashboard with statistics from the embedded original 1,406-round history
 - Recent multiplier chart and distribution
-- Add an observed round; data is saved in this browser/device
-- Import a CSV and export current data
-- Search and browse round history
-- Category pattern review with training/test split and minimum support
-- Offline cache once hosted and opened online once
+- AI Engine page: latest category sequence, historical matching support, observed rate, baseline comparison
+- Chronological holdout diagnostics using earlier rounds only for each evaluated result, including comparison of flagged hit rate against the holdout baseline
+- Pattern Lab with configurable 2/3/4-round categories and minimum support
+- Add observed rounds; changes persist in this browser/device
+- CSV import/export, search, pagination, restore original dataset
+- Installable PWA and offline cache after HTTPS hosting and first successful load
 
-IMPORTANT
-This is a historical analysis tool, not a reliable predictor of future crash-game results. It does not guarantee betting outcomes. Pattern analysis is statistical and historical only.
+IMPORTANT LIMITATION
+Navigator AI does not know or access the crash game's internal random-number generator. Historical patterns cannot reliably predict independent future outcomes. The engine is a statistical research tool, not a betting signal, guarantee, or financial advice. The backtest is diagnostic and can be affected by random variation, data quality, and changing conditions.
 
 OPEN LOCALLY
-Extract the ZIP. You can double-click index.html on a computer for a basic preview. Browser restrictions mean service-worker offline caching and install-to-home-screen require hosting over HTTPS.
+Extract the ZIP. Open index.html in a browser for a basic preview. Browser restrictions mean service-worker caching and install-to-home-screen require hosting over HTTPS.
 
-PUBLISH SO IT CAN BE INSTALLED ON ANDROID
-1. On your phone or computer, sign in to GitHub and create a new public repository named navigator-ai-app.
-2. Upload every file in this folder (index.html, app.js, data.js, style.css, manifest.json, sw.js, icon.svg, README.txt).
-3. Open the repository Settings → Pages. Choose Deploy from a branch, select main and /(root), then Save.
-4. Wait for GitHub Pages to provide the HTTPS website address. Open it in Chrome on Android.
+PUBLISH AND INSTALL ON ANDROID
+1. Create a public repository named navigator-ai-app on GitHub.
+2. Upload all files in this folder to the repository root.
+3. Open repository Settings → Pages. Choose Deploy from a branch, select main and /(root), then Save.
+4. Open the HTTPS Pages address in Chrome on Android.
 5. Use Chrome menu ⋮ → Add to Home screen (or Install app).
 
-DATA
-The original multiplier history is embedded in data.js so the app does not need a separate upload to display your initial 1,406 rounds. Changes are saved in localStorage on the device/browser used. Export CSV periodically if you want a backup. Clearing browser storage may remove locally saved changes.
+DATA SAFETY
+Changes are stored in localStorage on the browser/device used. Export CSV periodically as a backup. Clearing browser storage may remove local changes. This is not cloud-syncing data between devices.

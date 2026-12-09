@@ -1,7 +1,7 @@
 {
   "name": "Navigator AI",
   "short_name": "Navigator AI",
-  "description": "Multiplier history, statistics and pattern review",
+  "description": "Multiplier history, AI engine diagnostics and pattern review",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
